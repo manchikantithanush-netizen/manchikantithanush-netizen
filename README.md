@@ -15,8 +15,8 @@ I'm a Grade 11 student from Dubai studying in The Indian High School Dubai. I'm 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ## 🛠️ What I'm Working On
-- Completing a 15-hour Ethical Hacking practical course in Udemy by Zaid Sabih
 - Exploring current AI trends and prompt engineering such as experimenting with CLI tools, building and testing API integration, and testing new AI apps such as OpenClaw, NemoClaw etc.
+- Building *Prepable* - an grade logger and analyzer app with flutter
 - Building **Unread** - an Android horror game with flutter
 
 ## 🔗 Links
